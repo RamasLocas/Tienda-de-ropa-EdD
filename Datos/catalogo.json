@@ -1,0 +1,272 @@
+[
+    {
+        "codigo": "P003",
+        "nombre": "Campera Jean Clasica",
+        "talle": "M",
+        "color": "Azul",
+        "precio": 62000.0,
+        "stock": 10,
+        "categoria": "Camperas"
+    },
+    {
+        "codigo": "P022",
+        "nombre": "Campera Rompevientos",
+        "talle": "XL",
+        "color": "Verde",
+        "precio": 54000.0,
+        "stock": 8,
+        "categoria": "Camperas"
+    },
+    {
+        "codigo": "P008",
+        "nombre": "Campera Ecocuero",
+        "talle": "S",
+        "color": "Negro",
+        "precio": 92000.0,
+        "stock": 4,
+        "categoria": "Camperas"
+    },
+    {
+        "codigo": "P027",
+        "nombre": "Parka Gabardina",
+        "talle": "L",
+        "color": "Beige",
+        "precio": 98000.0,
+        "stock": 3,
+        "categoria": "Camperas"
+    },
+    {
+        "codigo": "P011",
+        "nombre": "Buzo Hoodie Oversize",
+        "talle": "L",
+        "color": "Gris",
+        "precio": 42000.0,
+        "stock": 15,
+        "categoria": "Buzos"
+    },
+    {
+        "codigo": "P025",
+        "nombre": "Buzo Canguro Friza",
+        "talle": "M",
+        "color": "Bordó",
+        "precio": 39500.0,
+        "stock": 12,
+        "categoria": "Buzos"
+    },
+    {
+        "codigo": "P001",
+        "nombre": "Buzo Cuello Redondo",
+        "talle": "S",
+        "color": "Blanco",
+        "precio": 35000.0,
+        "stock": 9,
+        "categoria": "Buzos"
+    },
+    {
+        "codigo": "P019",
+        "nombre": "Buzo Medio Cierre",
+        "talle": "XL",
+        "color": "Azul",
+        "precio": 46000.0,
+        "stock": 7,
+        "categoria": "Buzos"
+    },
+    {
+        "codigo": "P030",
+        "nombre": "Buzo Estampado Urbano",
+        "talle": "M",
+        "color": "Negro",
+        "precio": 44000.0,
+        "stock": 11,
+        "categoria": "Buzos"
+    },
+    {
+        "codigo": "P006",
+        "nombre": "Remera Basica Algodon",
+        "talle": "M",
+        "color": "Blanco",
+        "precio": 18000.0,
+        "stock": 25,
+        "categoria": "Remeras"
+    },
+    {
+        "codigo": "P018",
+        "nombre": "Remera Basica Algodon",
+        "talle": "L",
+        "color": "Negro",
+        "precio": 18000.0,
+        "stock": 20,
+        "categoria": "Remeras"
+    },
+    {
+        "codigo": "P012",
+        "nombre": "Remera Oversize Boxy",
+        "talle": "L",
+        "color": "Beige",
+        "precio": 24000.0,
+        "stock": 14,
+        "categoria": "Remeras"
+    },
+    {
+        "codigo": "P028",
+        "nombre": "Remera Estampada Rock",
+        "talle": "S",
+        "color": "Gris",
+        "precio": 22500.0,
+        "stock": 8,
+        "categoria": "Remeras"
+    },
+    {
+        "codigo": "P004",
+        "nombre": "Chomba Pique Clasica",
+        "talle": "XL",
+        "color": "Azul",
+        "precio": 29000.0,
+        "stock": 10,
+        "categoria": "Remeras"
+    },
+    {
+        "codigo": "P021",
+        "nombre": "Musculosa Deportiva",
+        "talle": "M",
+        "color": "Negro",
+        "precio": 16500.0,
+        "stock": 18,
+        "categoria": "Remeras"
+    },
+    {
+        "codigo": "P009",
+        "nombre": "Short Cargo Gabardina",
+        "talle": "M",
+        "color": "Verde",
+        "precio": 32000.0,
+        "stock": 9,
+        "categoria": "Shorts"
+    },
+    {
+        "codigo": "P024",
+        "nombre": "Bermuda Jean Gastado",
+        "talle": "L",
+        "color": "Celeste",
+        "precio": 36000.0,
+        "stock": 7,
+        "categoria": "Shorts"
+    },
+    {
+        "codigo": "P014",
+        "nombre": "Short Rustico Algodon",
+        "talle": "S",
+        "color": "Gris",
+        "precio": 21000.0,
+        "stock": 16,
+        "categoria": "Shorts"
+    },
+    {
+        "codigo": "P029",
+        "nombre": "Short Banio Secado Rapido",
+        "talle": "XL",
+        "color": "Rojo",
+        "precio": 23000.0,
+        "stock": 12,
+        "categoria": "Shorts"
+    },
+    {
+        "codigo": "P007",
+        "nombre": "Zapatillas Urbanas Lona",
+        "talle": "41",
+        "color": "Blanco",
+        "precio": 68000.0,
+        "stock": 8,
+        "categoria": "Zapatillas"
+    },
+    {
+        "codigo": "P016",
+        "nombre": "Zapatillas Running Air",
+        "talle": "42",
+        "color": "Negro",
+        "precio": 115000.0,
+        "stock": 5,
+        "categoria": "Zapatillas"
+    },
+    {
+        "codigo": "P002",
+        "nombre": "Zapatillas Skate Gamuza",
+        "talle": "40",
+        "color": "Gris",
+        "precio": 79000.0,
+        "stock": 6,
+        "categoria": "Zapatillas"
+    },
+    {
+        "codigo": "P023",
+        "nombre": "Zapatillas Botita Retro",
+        "talle": "43",
+        "color": "Rojo",
+        "precio": 89000.0,
+        "stock": 4,
+        "categoria": "Zapatillas"
+    },
+    {
+        "codigo": "P010",
+        "nombre": "Zapatillas Training",
+        "talle": "39",
+        "color": "Azul",
+        "precio": 74000.0,
+        "stock": 9,
+        "categoria": "Zapatillas"
+    },
+    {
+        "codigo": "P026",
+        "nombre": "Zapatillas Cuero Minimal",
+        "talle": "42",
+        "color": "Blanco",
+        "precio": 95000.0,
+        "stock": 5,
+        "categoria": "Zapatillas"
+    },
+    {
+        "codigo": "P031",
+        "nombre": "Zapatillas Puma",
+        "talle": "M",
+        "color": "Verdes",
+        "precio": 90000.0,
+        "stock": 2,
+        "categoria": "Zapatillas"
+    },
+    {
+        "codigo": "P005",
+        "nombre": "Borcegos Cuero Cania Alta",
+        "talle": "41",
+        "color": "Negro",
+        "precio": 125000.0,
+        "stock": 4,
+        "categoria": "Botas"
+    },
+    {
+        "codigo": "P017",
+        "nombre": "Botines Chelsea Gamuza",
+        "talle": "42",
+        "color": "Marron",
+        "precio": 110000.0,
+        "stock": 3,
+        "categoria": "Botas"
+    },
+    {
+        "codigo": "P013",
+        "nombre": "Botas Trekking Impermeables",
+        "talle": "43",
+        "color": "Verde",
+        "precio": 138000.0,
+        "stock": 5,
+        "categoria": "Botas"
+    },
+    {
+        "codigo": "P020",
+        "nombre": "Borcegos Plataforma",
+        "talle": "38",
+        "color": "Negro",
+        "precio": 118000.0,
+        "stock": 6,
+        "categoria": "Botas"
+    }
+]
